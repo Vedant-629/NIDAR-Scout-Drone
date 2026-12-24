@@ -1,0 +1,27 @@
+# Fusion 360 / CAD temporary files
+*.f3d~
+*.f3z~
+*.autosave
+*.bak
+*-backups/
+
+# PX4 / embedded build artifacts
+build/
+dist/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# Local secrets
+secrets.h
+.env
+.env.*
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
