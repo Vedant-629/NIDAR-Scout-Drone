@@ -2,6 +2,10 @@
 
 This folder contains the technical documentation for the Scout Drone.
 
+## CAD Model
+
+- [NIDAR Scout Drone assembly (STEP)](../CAD/Nidar_Scout_Drone.step)
+
 ## Documents
 
 1. [Airframe Design](Airframe-Design.md) — airframe geometry, LW-PLA wing manufacturing, carbon-fibre reinforcement, and available CAD views.
