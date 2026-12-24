@@ -138,6 +138,14 @@ The aircraft used a 4S, 10,000 mAh battery. The reported all-up mass was approxi
 
 These are approximate project-reported figures, not independently validated performance measurements. Actual endurance and speed depend on flight conditions, payload, battery condition, and operating profile.
 
+## CAD Model
+
+The repository includes a neutral STEP export of the aircraft assembly:
+
+- [Download NIDAR Scout Drone — STEP model](CAD/Nidar_Scout_Drone.step)
+
+The STEP file can be opened in Fusion 360 and other CAD applications that support STEP. The native editable Fusion 360 project and its parametric feature history are not included.
+
 ## Documentation
 
 Detailed project notes are available in the [Documentation](Documentation/) folder:
