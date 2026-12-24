@@ -160,6 +160,7 @@ Detailed project notes are available in the [Documentation](Documentation/) fold
 
 ```text
 NIDAR-Scout-Drone/
+├── .gitignore
 ├── CAD/
 ├── Images/
 │   ├── LW-PLA_Wing.jpeg
