@@ -162,6 +162,7 @@ Detailed project notes are available in the [Documentation](Documentation/) fold
 NIDAR-Scout-Drone/
 ├── .gitignore
 ├── CAD/
+│   └── Nidar_Scout_Drone.step
 ├── Images/
 │   ├── LW-PLA_Wing.jpeg
 │   ├── LW-PLA_Wing_Printing.mp4
@@ -175,6 +176,7 @@ NIDAR-Scout-Drone/
 │   ├── VTOL_3D_Top.png
 │   └── VTOL_3D_V-Tail.png
 ├── Documentation/
+│   ├── README.md
 │   ├── Airframe-Design.md
 │   ├── Avionics-and-Communication.md
 │   ├── Performance-and-System-Specifications.md
